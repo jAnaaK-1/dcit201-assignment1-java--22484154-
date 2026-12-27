@@ -44,7 +44,7 @@ Jethro Ampofo (055****345): GHS 6350.00
 
 
 
-#####Q2.
+#####Q2.Inheritance
 
 Vehicle heirachy diagram
 Vehicle
@@ -77,7 +77,7 @@ Reg: GW-8765-24 | Capacity: 35 | Company: VIP Jeoun | Wi-Fi: Yes
 Fare for 20 km: GHS 90.00
 
 
-######Q3.
+######Q3.Polymorphism
 
 Compile-time polymorphism: the two overloaded calculateBonus methods in Payroll. The compiler picks one based on the arguments.
 Run-time polymorphism: subclasses override getRole() and calculatePay(). Java picks the version while the program runs.
@@ -99,3 +99,18 @@ Ama Mensah is on a fixed amount.
 Kofi Boateng worked 175.0 hours.
 Esi Owusu sold GHS 50000.00.
 Yaw Darko is on a fixed amount.
+
+####### Q4.Abstraction
+
+Compiler error:
+NotificationTest.java:4: error: Notification is abstract; cannot be instantiated
+        Notification n = new Notification("0241234567", "Hello");
+                         ^
+1 error
+
+Notification is declared abstract, so no object can be created from it directly. It has no code for getChannel(), isValidRecipient() or getCost(), so such an object would not know how to carry out send(). We create a subclass such as SmsNotification instead. A Notification variable can still refer to that subclass object. I removed the line so the program compiles.
+
+
+All notifications share data (recipient and message) and behaviour (the getters and send()). An abstract class can hold these fields, set them in a constructor and write send() once. Making send() final stops subclasses from changing its steps. The parts that differ between channels are left abstract, so each concrete subclass must supply them.
+
+Being schedulable is an ability that only some notifications have. SMS and email have it, but push does not. An interface describes what a class can do without giving it shared data. A class can extend only one class but can implement interfaces as well, so SmsNotification extends Notification and also implements Schedulable. If schedule() were in Notification, PushNotification would be forced to have it too.
