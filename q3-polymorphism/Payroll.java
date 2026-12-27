@@ -8,12 +8,10 @@ public class Payroll {
         return total;
     }
 
-    // Default bonus: 10% of pay
     public static double calculateBonus(Employee e) {
         return calculateBonus(e, 10);
     }
 
-    // percent is given as a number, e.g. 15 means 15%
     public static double calculateBonus(Employee e, double percent) {
         return e.calculatePay() * percent / 100;
     }
