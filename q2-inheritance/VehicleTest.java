@@ -1,4 +1,4 @@
-
+//Jethro Adjei-Anim 22484154 q2 
 public class VehicleTest {
     public static void main(String[] args) {
         Vehicle[] vehicles = {

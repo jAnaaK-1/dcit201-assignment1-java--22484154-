@@ -1,4 +1,4 @@
-
+//Jethro Adjei-Anim 22484154 q2 
 public class VipBus extends IntercityBus {
     private final boolean hasWifi;
 

@@ -1,3 +1,5 @@
+//Jethro Adjei-Anim 22484154 q2 
+
 public class Vehicle {
     private final String registrationNumber;
     private final int capacity;

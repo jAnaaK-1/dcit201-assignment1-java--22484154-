@@ -1,4 +1,4 @@
-
+//Jethro Adjei-Anim 22484154 q1
 public class MoMoWallet {
 
     private String ownerName;

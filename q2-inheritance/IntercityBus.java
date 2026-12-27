@@ -1,3 +1,4 @@
+//Jethro Adjei-Anim 22484154 q2 
 public class IntercityBus extends Vehicle {
     private final String company;
 
