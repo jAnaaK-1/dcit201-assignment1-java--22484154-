@@ -78,6 +78,12 @@ Fare for 20 km: GHS 90.00
 
 
 ######Q3.
+
+Compile-time polymorphism: the two overloaded calculateBonus methods in Payroll. The compiler picks one based on the arguments.
+Run-time polymorphism: subclasses override getRole() and calculatePay(). Java picks the version while the program runs.
+Correct roles: Employee[] only sets the reference type. Each object keeps its actual class, so Java calls that class's getRole().
+
+
 Code Output:
 Staff ID: S001|Name: Ama Mensah|Role: Salaried|Salary: 0.0
 Staff ID: H002|Name: Kofi Boateng|Role: Hourly|Salary: 3650.0
