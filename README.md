@@ -114,3 +114,17 @@ Notification is declared abstract, so no object can be created from it directly.
 All notifications share data (recipient and message) and behaviour (the getters and send()). An abstract class can hold these fields, set them in a constructor and write send() once. Making send() final stops subclasses from changing its steps. The parts that differ between channels are left abstract, so each concrete subclass must supply them.
 
 Being schedulable is an ability that only some notifications have. SMS and email have it, but push does not. An interface describes what a class can do without giving it shared data. A class can extend only one class but can implement interfaces as well, so SmsNotification extends Notification and also implements Schedulable. If schedule() were in Notification, PushNotification would be forced to have it too.
+
+
+Code Output:
+SMS to 0241234567: Lectures resume on Monday. (Cost: GHS 0.05)
+Email to ama@st.ug.edu.gh: Your exam timetable is now ava... (Cost: GHS 0.00)
+Push to tok_abc12345: Fees deadline is Friday. (Cost: GHS 0.00)
+FAILED: invalid SMS recipient: 12345
+SMS to 0201234567: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA... (Cost: GHS 0.10)
+
+Total cost: GHS 0.15
+
+SMS to 0241234567 scheduled for 2027-01-11 08:00
+Email to ama@st.ug.edu.gh scheduled for 2027-01-11 08:00
+SMS to 0201234567 scheduled for 2027-01-11 08:00
