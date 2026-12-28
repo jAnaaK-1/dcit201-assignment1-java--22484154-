@@ -1,3 +1,4 @@
+//Jethro Adjei-Anim - 22484154 - q3
 public class CommissionEmployee extends Employee {
     private double salesTotal;
     private double commissionRate;
